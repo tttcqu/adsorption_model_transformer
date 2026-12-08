@@ -1,0 +1,29 @@
+{
+  "points": 404876,
+  "frameworks": 4258,
+  "gases": 11,
+  "split_points": {
+    "test": 44706,
+    "train": 277298,
+    "val": 82872
+  },
+  "origin_points": {
+    "nist_experiment": 10373,
+    "raspa_simulation": 360748,
+    "raspa_simulation_high_pressure_50_100bar_Ar": 4198,
+    "raspa_simulation_high_pressure_50_100bar_CF4": 4122,
+    "raspa_simulation_high_pressure_50_100bar_CO2": 3796,
+    "raspa_simulation_high_pressure_50_100bar_H2": 4200,
+    "raspa_simulation_high_pressure_50_100bar_N2": 4196,
+    "raspa_simulation_high_pressure_50_100bar_O2": 4198,
+    "raspa_simulation_high_pressure_50_100bar_butane": 2346,
+    "raspa_simulation_high_pressure_50_100bar_cyclopentane": 2514,
+    "raspa_simulation_high_pressure_50_100bar_ethanol": 1566,
+    "raspa_simulation_high_pressure_50_100bar_propane": 2420,
+    "self_experiment": 199
+  },
+  "best_epoch": 29,
+  "seed": 242,
+  "demo_weights_match_original": true,
+  "missing_structures": []
+}

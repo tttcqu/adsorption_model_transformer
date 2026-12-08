@@ -1,0 +1,49 @@
+{
+  "protocol": "material_gas_pair_holdout_v2",
+  "base_master_sha256": "5ba4cf025e17acabe760cd30802baa7574d673f31698bbe08a203c15132aef7f",
+  "master_sha256": "a4bda55ee3b25c3074814e06ffb75ddf0da7c42dcfb1ebef249efffa95a1f559",
+  "feature_groups_sha256": "a92fe65ae7c7d16f5ae7e4023a9ca70175eb4a03da6d4646e3da1f05d2d3b171",
+  "gas8_descriptors_sha256": "e2905a6641bdd0692db461b469a045eab990e8b3dd3fb84033e87bc07032d870",
+  "target_pairs": {
+    "ZIF-8": [
+      "propane"
+    ],
+    "UiO-66": [
+      "Ar",
+      "N2"
+    ],
+    "MgMOF-74": [
+      "Ar",
+      "N2"
+    ]
+  },
+  "matched_framework_ids": {
+    "ZIF-8": [
+      "exp:OFERUN:Ar",
+      "exp:OFERUN:O2",
+      "exp:OFERUN:butane",
+      "exp:OFERUN:ethanol",
+      "exp:OFERUN:isobutane",
+      "exp:OFERUN:propane",
+      "mof:2006[Zn][sod]3[ASR]1",
+      "mof:2011[Zn][sod]3[ASR]2",
+      "mof:2018[Zn][sod]3[ASR]14"
+    ],
+    "UiO-66": [],
+    "MgMOF-74": [
+      "mof:2016[Mg][nan]3[ASR]5"
+    ]
+  },
+  "moved_existing_points": 100,
+  "moved_existing_by_old_split": {
+    "train": 69,
+    "val": 31
+  },
+  "self_experiment_positive_points": 199,
+  "self_experiment_analytic_zero_points": 1,
+  "other_material_gas_records_original_splits_preserved": true,
+  "pretrained_encoder_used": false,
+  "original_id_column": "original_framework_id",
+  "structure_audit": "All current simulation candidates containing Mg, Zr or Zn (including mixed metals), plus experimental CIF composition candidates; H stripped, primitive/supercell structure matching. See material_identity_audit.",
+  "caveat": "Exact structure matching does not equate functionalized or defective analogues with pristine parent materials."
+}

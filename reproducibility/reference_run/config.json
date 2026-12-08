@@ -1,0 +1,33 @@
+{
+  "seed": 242,
+  "hidden": 192,
+  "heads": 8,
+  "layers": 2,
+  "decoder_layers": 3,
+  "epochs": 200,
+  "batch_size": 64,
+  "types": [
+    "henry",
+    "langmuir",
+    "dual_site_langmuir",
+    "sips_hill",
+    "toth"
+  ],
+  "curve_generator": "fixed_knot_query_independent_v1",
+  "fixed_pressure_log10_pa": [
+    -12.0,
+    8.0
+  ],
+  "fixed_intervals": 160,
+  "fixed_reference_log10_pa": 6.0,
+  "no_early_stop": false,
+  "init_encoder_sha256": null,
+  "freeze_encoder_epochs": 0,
+  "max_shape_strength": 2.0,
+  "calibration_framework_fraction": 0.15,
+  "master_sha256": "fae5d9f85c5d4264669b5f998ca237d33dea52f296a0de049a1ccb866478a11f",
+  "labels_sha256": "a388e2aff0b3d034db5bb929926faa64b668e2fd9e3bd8119c2cca2cd505c2b2",
+  "model_sha256": "83c48811053fb430a7df31d2bacea74243795446e2f007783c1c542da5ef4758",
+  "train_sha256": "16282b140f77c73a0232a21d817d0040d254a3a563cf4ed8cdf484e48269297c",
+  "public_data": false
+}

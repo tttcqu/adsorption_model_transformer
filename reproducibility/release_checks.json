@@ -1,0 +1,29 @@
+{
+  "smoke": false,
+  "all_test": {
+    "n": 44706,
+    "mae": 0.42929150333991745,
+    "rmse": 2.03169870343068,
+    "r2": 0.9010281981036055
+  },
+  "excluding_self_experiment": {
+    "n": 44553,
+    "mae": 0.4249929814017524,
+    "rmse": 2.0309698620625634,
+    "r2": 0.9006190687536629
+  },
+  "saved_predictions_match": true,
+  "training_smoke_passed": true,
+  "demo_passed": true,
+  "screening_smoke_candidates": 16,
+  "python": "3.11.8",
+  "environment": {
+    "torch": "2.11.0",
+    "numpy": "2.3.2",
+    "pandas": "3.0.2",
+    "scipy": "1.16.0",
+    "scikit-learn": "1.7.1",
+    "matplotlib": "3.10.8"
+  },
+  "historical_check_note": "The full-test comparison was performed before archived result directories were removed. The current evaluator regenerates results from the checkpoint and master."
+}

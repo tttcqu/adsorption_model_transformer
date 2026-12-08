@@ -1,0 +1,51 @@
+{
+  "replacements": [
+    {
+      "type": "cof",
+      "gas": "H2",
+      "new_rows": 17061,
+      "replaced_rows": 13770,
+      "extra_new_rows": 3291,
+      "source": "single/cof/hydrogen_xin_cof_summary.csv",
+      "sha256": "d940cbc0d2d0bfe908b76c2a51c7434b596883c3a40475acf10105866975952a"
+    },
+    {
+      "type": "mof",
+      "gas": "H2",
+      "new_rows": 23100,
+      "replaced_rows": 23100,
+      "extra_new_rows": 0,
+      "source": "single/mof/hydrogen_xin_summary.csv",
+      "sha256": "4a55774e921b70e3fcfe77c3c5eb171d6620f13d58eb1a4d0fb3764e7c324a20"
+    },
+    {
+      "type": "mof",
+      "gas": "O2",
+      "new_rows": 23100,
+      "replaced_rows": 23098,
+      "extra_new_rows": 2,
+      "source": "single/mof/oxygen_xin_summary.csv",
+      "sha256": "2ce0b2e2eb308a17c36f964df04acee3f6d710a1afd85ad7805e8a67208788d7"
+    },
+    {
+      "type": "mof",
+      "gas": "N2",
+      "new_rows": 23100,
+      "replaced_rows": 23096,
+      "extra_new_rows": 4,
+      "source": "single/mof/nitrogen_xin_summary.csv",
+      "sha256": "3289d2d02f190d651f25f1260dcebb79527ef2265578032a2105ed33771dc1e5"
+    }
+  ],
+  "total_rows": 404876,
+  "split": {
+    "test": 44706,
+    "train": 277298,
+    "val": 82872
+  },
+  "removed_stale_labels": 403,
+  "seed": 242,
+  "epochs": 200,
+  "base": "V10",
+  "policy": "Replace existing simulation targets only; preserve all identities and splits; remove affected stale equation labels; no warm start"
+}

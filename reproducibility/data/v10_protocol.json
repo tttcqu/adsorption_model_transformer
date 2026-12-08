@@ -1,0 +1,30 @@
+{
+  "version": "V10",
+  "base": "V9; only original NIST Ar group splits changed",
+  "seeds": [
+    42,
+    142,
+    242,
+    442,
+    542
+  ],
+  "max_epochs": 200,
+  "train_self_points": 46,
+  "test_self_points": 154,
+  "positive_test_points": 153,
+  "zero_test_points": 1,
+  "training_curve": "UIO-66-Ar-87.3K",
+  "architecture_changed": false,
+  "pretraining": false,
+  "other_original_splits_unchanged": false,
+  "interpretation": "UiO-66 Ar is training fit, not test performance. Remaining self-experiment curves are test; UiO-66 N2 is cross-gas prediction for a seen material.",
+  "early_stopping": true,
+  "nist_ar_split_seed": 42,
+  "nist_ar_split_method": "14 material-gas groups: 10 train, 2 val, 2 test; choose disjoint pairs closest to 15 percent point counts per holdout; tie order shuffled seed42",
+  "nist_ar_points": {
+    "test": 77,
+    "train": 353,
+    "val": 74
+  },
+  "removed_training_labels": 0
+}

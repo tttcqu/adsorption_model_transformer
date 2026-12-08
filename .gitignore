@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 outputs/
+outputs_seed*/
+outputs_smoke*/
+*.log

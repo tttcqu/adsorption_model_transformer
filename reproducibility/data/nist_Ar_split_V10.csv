@@ -1,0 +1,15 @@
+framework_id,nist_material_name,points,old_split,new_split
+exp:BUKMUQ:Ar,Zn(pydc)(dma),15,train,train
+exp:CANYIB:Ar,[Co3(ndc)-(HCOO)3(mu3-OH)(H2O)]n,9,train,train
+exp:DAPXID:Ar,C60H193N12O120.5Na4Cu6Mn4,42,train,train
+exp:DIHVIB:Ar,CuBTC,118,train,train
+exp:GUSNENSL:Ar,MIL-53(Cr),18,train,test
+exp:MALFUD:Ar,3Inf[(Cu(mu4-O)(mu2-OH)2(Me2trzpba)4],59,train,test
+exp:OFERUN:Ar,ZIF-8,40,train,train
+exp:ORIVOC:Ar,Zn-MOF-74,31,train,val
+exp:ORIVUI:Ar,MOF-74-Ni,22,train,train
+exp:ORIWAP:Ar,MOF-74-Co,29,train,train
+exp:SAKNOJ:Ar,PCN-105,43,train,val
+exp:TASXIW:Ar,{[Zn2(H2dht)(dht)0.5)(azpy)0.5]},19,train,train
+exp:TONKIR:Ar,Ni(bodc)(ted)0.5,29,train,train
+exp:VEFLUP:Ar,Desolvated C30H36Co2N2O16,30,train,train

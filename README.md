@@ -1,32 +1,39 @@
 # Gas adsorption isotherm prediction
 
-This package contains the curated NIST adsorption data, the best adsorption model, MOF and COF crystal structures, and a runnable prediction demo.
+## Overview
 
-## Files
+A Transformer guided by classical adsorption models predicts gas adsorption isotherms from porous material descriptors, gas properties, temperature, and pressure. This repository provides the trained model, data, and code for prediction, training, and evaluation.
 
-- `data/nist_adsorption.csv` — 10,373 processed experimental adsorption records from the NIST/ARPA-E database, with source references, measurement conditions and material descriptors.
-- `model/best_model.pt` — model weights, feature normalization parameters and architecture settings.
-- `structures/MOF/` — 9,835 MOF CIF files.
-- `structures/COF/` — all 517 source COF CIF files. 
-- `data/structure_manifest.csv` — material identifiers, CIF paths and availability for the demo.
-- `data/material_descriptors.csv` — precomputed inputs for 9,835 MOFs and 510 COFs.
-- `data/gas_descriptors.csv` — gas identifiers and gas descriptors.
-- `data/feature_groups.json` — input feature names and ordering.
-- `demo.py`, `inference.py`, `model.py`, `components.py` — prediction code.
+## Installation
 
-## Run the demo
-
-Use Python 3.10 or newer. From this directory, run:
+Use Python 3.10 or newer. From the repository root, install NumPy, pandas, PyTorch, SciPy, scikit-learn, and Matplotlib:
 
 ```bash
 python -m pip install -r requirements.txt
+```
+
+## Usage
+
+Run the prediction demo:
+
+```bash
 python demo.py
 ```
 
-The demo predicts an H2 isotherm at 298 K for JUC-551. Results are saved to `outputs/isotherm.csv`. To use another material or gas:
+The demo predicts H2 adsorption in JUC-551 at 298 K and saves the result to `outputs/isotherm.csv`.
+
+Retrain the model:
 
 ```bash
-python demo.py --material "cof:00229_JUC-551" --gas CO2 --temperature 298 --pressures 0.1 0.5 1 5 10 --output outputs/co2_isotherm.csv
+python reproducibility/train.py --seed 242 --epochs 200 --batch-size 64 --workers 4 --threads 4 --output-dir outputs_seed242
 ```
 
-Use the exact material identifier in `data/structure_manifest.csv` and a gas key in `data/gas_descriptors.csv`. Temperature is in K, pressure arguments are absolute pressure in bar, and predicted uptake is in mol/kg. `selected_model` reports the base isotherm selected by the model.
+Training results are saved to `reproducibility/outputs_seed242/`. A GPU is used automatically when available.
+
+Evaluate the released model on the test set:
+
+```bash
+python reproducibility/evaluate_checkpoint.py
+```
+
+Predictions and metrics are saved to `reproducibility/outputs/evaluation/`.
